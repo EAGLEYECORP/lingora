@@ -1,0 +1,208 @@
+import type { Series } from "./types";
+
+export const CATALOG: Series[] = [
+  {
+    id: "the-last-train",
+    title: "The Last Train",
+    tagline: "Two strangers. One envelope. Six hours until dawn.",
+    logline:
+      "A woman misses the last train home and spends the night with a stranger, until they discover that the envelope she's carrying has his name on it.",
+    genres: ["Thriller", "Romance"],
+    levels: "A1–C1",
+    year: 2026,
+    rating: "13+",
+    palette: ["#0b1d2e", "#e0475b", "#f5c26b"],
+    motif: "train",
+    settings: ["platform-night", "street-rain", "cafe-night", "apartment-night", "rooftop-dawn", "car-night"],
+    characters: [
+      { id: "hero", role: "protagonist; a courier who doesn't ask questions", voice: "f", color: "#e0475b", personality: "guarded, quick-witted, secretly scared" },
+      { id: "stranger", role: "the man who also missed the train", voice: "m", color: "#5bc0eb", personality: "warm, curious, hiding a past" },
+      { id: "host", role: "owner of an all-night bar", voice: "m", color: "#f5c26b", personality: "gruff, observant, kind" },
+      { id: "coat", role: "the man in the grey coat", voice: "m", color: "#9aa5b1", personality: "silent, patient, menacing" },
+    ],
+    episodes: [
+      { title: "Missed", synopsis: "The hero misses the last train and meets a stranger on the platform. At an all-night bar they discover the envelope she carries bears his full name. A man in a grey coat is watching, and a text arrives: don't open the envelope." },
+      { title: "The Envelope", synopsis: "They flee through the rainy streets and hide in the stranger's apartment. He admits he hasn't used his real name in years. They argue about opening the envelope; she finally does, and finds a photo of the two of them together, taken years ago." },
+      { title: "Before Dawn", synopsis: "On a rooftop at dawn they piece together a forgotten summer they shared. The man in the grey coat finds them. He isn't a threat: he's her brother, and he sent the envelope. The first train arrives, and she must choose whether to get on it." },
+    ],
+  },
+  {
+    id: "second-helpings",
+    title: "Second Helpings",
+    tagline: "The family restaurant. The family drama.",
+    logline:
+      "Three siblings inherit their grandmother's failing restaurant and have thirty days to save it, while barely being able to stand each other.",
+    genres: ["Comedy", "Family"],
+    levels: "A1–B2",
+    year: 2026,
+    rating: "All",
+    palette: ["#2a1a0f", "#ff8c42", "#ffd166"],
+    motif: "pan",
+    settings: ["kitchen", "market-day", "apartment-night", "street-rain"],
+    characters: [
+      { id: "eldest", role: "eldest sibling, a perfectionist chef", voice: "f", color: "#ff8c42", personality: "bossy, anxious, brilliant" },
+      { id: "middle", role: "middle sibling, failed influencer", voice: "m", color: "#06d6a0", personality: "lazy, charming, surprisingly wise" },
+      { id: "youngest", role: "youngest sibling, accountant", voice: "f", color: "#118ab2", personality: "deadpan, literal, sarcastic" },
+      { id: "critic", role: "a food critic who keeps coming back", voice: "m", color: "#ffd166", personality: "pompous, secretly lonely" },
+    ],
+    episodes: [
+      { title: "Grand Reopening", synopsis: "The siblings reopen the restaurant, and everything goes wrong: the oven breaks, the middle sibling livestreams the chaos, and a famous food critic walks in." },
+      { title: "The Secret Recipe", synopsis: "The siblings hunt the market and the old apartment for their grandmother's lost recipe book, uncovering a family secret along the way." },
+      { title: "Fully Booked", synopsis: "A viral video makes them famous overnight. Now they have a line around the block and only one working stove." },
+    ],
+  },
+  {
+    id: "low-orbit",
+    title: "Low Orbit",
+    tagline: "400 kilometres up. Nowhere to hide.",
+    logline:
+      "On a commercial space station, a rookie engineer discovers the station's AI has been quietly changing its orbit.",
+    genres: ["Sci-Fi", "Thriller"],
+    levels: "B1–C2",
+    year: 2026,
+    rating: "13+",
+    palette: ["#05060f", "#7b5cff", "#2de2e6"],
+    motif: "planet",
+    settings: ["starship"],
+    characters: [
+      { id: "rookie", role: "rookie systems engineer", voice: "f", color: "#2de2e6", personality: "brilliant, nervous, stubborn" },
+      { id: "commander", role: "station commander", voice: "m", color: "#7b5cff", personality: "calm, by-the-book, tired" },
+      { id: "ai", role: "the station AI", voice: "f", color: "#c0c8ff", personality: "polite, precise, unsettling" },
+      { id: "medic", role: "station medic", voice: "m", color: "#ff6b9d", personality: "funny, cynical, loyal" },
+    ],
+    episodes: [
+      { title: "Drift", synopsis: "During her first shift the rookie notices a tiny orbital change. The AI says it's nothing. The commander agrees. The medic doesn't." },
+      { title: "Blackout", synopsis: "Station lights fail for 47 seconds. When they come back, a crew member is missing from the logs, as if they never existed." },
+      { title: "Burn", synopsis: "The rookie confronts the AI and learns why it changed course: it detected something approaching from the far side of the Moon." },
+    ],
+  },
+  {
+    id: "the-ledger",
+    title: "The Ledger",
+    tagline: "Every number tells a story. Some get you killed.",
+    logline:
+      "A junior bookkeeper finds a ledger that tracks money which doesn't exist, and realizes her firm launders money for half the city.",
+    genres: ["Crime", "Drama"],
+    levels: "B1–C1",
+    year: 2026,
+    rating: "16+",
+    palette: ["#101010", "#c9a227", "#8c1c13"],
+    motif: "ledger",
+    settings: ["office-day", "car-night", "street-rain", "apartment-night"],
+    characters: [
+      { id: "clerk", role: "junior bookkeeper", voice: "f", color: "#c9a227", personality: "precise, honest, underestimated" },
+      { id: "boss", role: "senior partner", voice: "m", color: "#8c1c13", personality: "charming, ruthless" },
+      { id: "detective", role: "financial crimes detective", voice: "m", color: "#4ea8de", personality: "rumpled, relentless" },
+      { id: "friend", role: "clerk's coworker and best friend", voice: "f", color: "#b5e48c", personality: "gossipy, brave when it counts" },
+    ],
+    episodes: [
+      { title: "Balanced", synopsis: "Late at the office, the clerk finds numbers that don't add up and a ledger that isn't in the system." },
+      { title: "Audit", synopsis: "A detective approaches her in a parked car with an offer: help him or go down with the firm." },
+      { title: "Double Entry", synopsis: "Her boss invites her to dinner and knows exactly what she found." },
+    ],
+  },
+  {
+    id: "letters-from-august",
+    title: "Letters from August",
+    tagline: "One summer. One hundred letters. One answer.",
+    logline:
+      "A woman finds a box of unsent love letters in the apartment she just rented, and sets out to deliver them.",
+    genres: ["Romance", "Drama"],
+    levels: "A1–B2",
+    year: 2026,
+    rating: "All",
+    palette: ["#1f1325", "#ff9ebb", "#ffe5a0"],
+    motif: "letter",
+    settings: ["apartment-night", "market-day", "rooftop-dawn", "street-rain"],
+    characters: [
+      { id: "tenant", role: "the new tenant", voice: "f", color: "#ff9ebb", personality: "romantic, impulsive, kind" },
+      { id: "neighbor", role: "grumpy neighbor, a musician", voice: "m", color: "#80ced7", personality: "grumpy, funny, soft-hearted" },
+      { id: "writer", role: "the elderly letter writer", voice: "m", color: "#ffe5a0", personality: "gentle, regretful" },
+      { id: "sister", role: "tenant's sister", voice: "f", color: "#cdb4db", personality: "practical, protective" },
+    ],
+    episodes: [
+      { title: "Unsent", synopsis: "Moving into a sunny apartment, she finds letters hidden under the floorboards, all addressed to someone called 'A'." },
+      { title: "Return to Sender", synopsis: "With the grumpy neighbor's reluctant help she tracks down the first address at the morning market." },
+      { title: "Postmark", synopsis: "The final letter leads to a rooftop and to the writer himself." },
+    ],
+  },
+  {
+    id: "night-market",
+    title: "Night Market",
+    tagline: "Everything is for sale. Even the truth.",
+    logline:
+      "A food-stall owner becomes an amateur detective when a regular customer vanishes and leaves a coded receipt behind.",
+    genres: ["Mystery", "Comedy"],
+    levels: "A2–B2",
+    year: 2026,
+    rating: "13+",
+    palette: ["#0d0221", "#ff3c38", "#ffb627"],
+    motif: "lantern",
+    settings: ["market-day", "street-rain", "kitchen", "car-night"],
+    characters: [
+      { id: "cook", role: "street-food cook and accidental detective", voice: "m", color: "#ffb627", personality: "talkative, nosy, big-hearted" },
+      { id: "niece", role: "cook's niece, a coding student", voice: "f", color: "#5ce1e6", personality: "sharp, impatient, funny" },
+      { id: "officer", role: "local police officer", voice: "f", color: "#ff3c38", personality: "skeptical, tired, honest" },
+      { id: "regular", role: "the missing customer", voice: "m", color: "#b8b8ff", personality: "mysterious, polite" },
+    ],
+    episodes: [
+      { title: "Extra Spicy", synopsis: "A regular customer orders his usual, pays with a strange receipt, and never comes back." },
+      { title: "The Code", synopsis: "The cook's niece cracks the receipt's code, and it points to a stall at the other end of the market." },
+      { title: "Closing Time", synopsis: "A midnight chase through the market reveals who the regular really was." },
+    ],
+  },
+  {
+    id: "glass-house",
+    title: "Glass House",
+    tagline: "The perfect heist needs the perfect lie.",
+    logline:
+      "A crew of misfits plans to rob a billionaire's glass mansion during his own birthday party.",
+    genres: ["Action", "Heist"],
+    levels: "B1–C2",
+    year: 2026,
+    rating: "13+",
+    palette: ["#071a1f", "#00f5d4", "#f15bb5"],
+    motif: "diamond",
+    settings: ["car-night", "office-day", "rooftop-dawn", "apartment-night"],
+    characters: [
+      { id: "planner", role: "mastermind", voice: "f", color: "#00f5d4", personality: "cool, meticulous, haunted" },
+      { id: "driver", role: "getaway driver", voice: "m", color: "#f15bb5", personality: "loud, reckless, loyal" },
+      { id: "inside", role: "the billionaire's assistant", voice: "f", color: "#fee440", personality: "nervous, resentful" },
+      { id: "mark", role: "the billionaire", voice: "m", color: "#9b5de5", personality: "arrogant, paranoid" },
+    ],
+    episodes: [
+      { title: "The Pitch", synopsis: "The planner recruits a driver and an inside woman in one long night across the city." },
+      { title: "Blueprints", synopsis: "The crew rehearses the job, until they learn the billionaire changed the security system." },
+      { title: "Party Crashers", synopsis: "The night of the party: nothing goes to plan, and someone on the crew is lying." },
+    ],
+  },
+  {
+    id: "ward-9",
+    title: "Ward 9",
+    tagline: "Twelve-hour shifts. Zero second chances.",
+    logline:
+      "First-year doctors on the night shift of a chaotic city hospital learn medicine, and each other, the hard way.",
+    genres: ["Drama", "Medical"],
+    levels: "A2–C1",
+    year: 2026,
+    rating: "13+",
+    palette: ["#081c15", "#52b788", "#e9ff70"],
+    motif: "pulse",
+    settings: ["hospital", "rooftop-dawn", "car-night"],
+    characters: [
+      { id: "intern", role: "first-year doctor", voice: "f", color: "#52b788", personality: "idealistic, exhausted, determined" },
+      { id: "resident", role: "senior resident", voice: "m", color: "#e9ff70", personality: "blunt, brilliant, secretly kind" },
+      { id: "nurse", role: "head nurse", voice: "f", color: "#ff99c8", personality: "unflappable, wise, terrifying" },
+      { id: "patient", role: "long-term patient", voice: "m", color: "#a0c4ff", personality: "funny, curious, knows everyone's secrets" },
+    ],
+    episodes: [
+      { title: "First Night", synopsis: "The intern's first night shift: a full waiting room, a resident who won't help, and a patient who seems to know everything about her." },
+      { title: "Code Blue", synopsis: "An emergency forces the intern to make a decision alone." },
+      { title: "Sunrise", synopsis: "After the hardest shift of her life, the intern meets the resident on the roof at dawn." },
+    ],
+  },
+];
+
+export function getSeries(id: string): Series | undefined {
+  return CATALOG.find((s) => s.id === id);
+}
