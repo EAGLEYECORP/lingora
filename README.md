@@ -41,6 +41,14 @@ npm run dev                  # http://localhost:3000
 
 Production: `npm run build && npm start`, or deploy to Vercel (set `ANTHROPIC_API_KEY` in project env vars).
 
+### GitHub Pages (static)
+
+`.github/workflows/pages.yml` builds a fully static version (`GITHUB_PAGES=1`, served from `/<repo>/`) on every push and deploys it to GitHub Pages.
+Since Pages has no server, the `/api` route is left out: studio cuts play instantly, and on-demand episodes are written straight from the viewer's browser using an Anthropic API key they paste in (it's stored only in their browser and sent only to `api.anthropic.com`).
+Build it locally with `npm run build:pages` (output in `out/`).
+
+One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Pages for a private repository requires a paid GitHub plan; otherwise make the repository public.
+
 **Voices:** dialogue uses the browser's Web Speech API, so quality depends on the voices installed on the device. Chrome, Edge and Safari ship good ones. If no voice exists for a language, lines play as timed subtitles. Pronunciation scoring needs speech recognition (Chrome, Edge, Safari).
 
 ## Structure

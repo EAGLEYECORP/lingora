@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: "Original series, made from scratch in the language you're learning. Entertainment first, fluency as a side effect.",
   applicationName: "Lingora",
   appleWebApp: { capable: true, title: "Lingora", statusBarStyle: "black-translucent" },
-  icons: { icon: "/icon.svg", apple: "/icon.svg" },
+  icons: { icon: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg`, apple: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/icon.svg` },
 };
 
 export const viewport: Viewport = {
