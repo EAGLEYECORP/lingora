@@ -28,7 +28,7 @@ Entertainment first, fluency as a side effect. Product vision: [docs/PRODUCT_VIS
 
 ### Content
 
-- **Studio cuts** play instantly with no API key: *The Last Train*, episode 1, in Spanish (Clear and Native tiers), French and Japanese. Each version is transcreated, not translated: Madrid / Paris / Tokyo, local food and manners, and a full per-word dictionary.
+- **Studio cuts** play instantly with no API key: *The Last Train*, episode 1, in 9 languages: Spanish (Spain, Clear and Native tiers), Mexican Spanish, French, German, Italian, Brazilian Portuguese, Japanese, Korean and Mandarin. Each version is transcreated, not translated: Madrid, Mexico City, Paris, Munich, Rome, São Paulo, Tokyo, Seoul and Shanghai each get local food, manners and slang, and a full per-word dictionary.
 - **On-demand episodes:** every other series, episode, language and tier is written by Claude the first time someone presses play. It uses the language-neutral story bible, adapts the story to the culture, writes at your tier, weaves in your review-due words, and returns a validated script with dictionary and culture notes. Results are cached on disk (`.cache/`) and in the browser.
 
 ## Run it

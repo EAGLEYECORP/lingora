@@ -370,7 +370,7 @@ export default function Player({ script, prefs, seriesTitle, totalEpisodes, star
           <div className="menu-row">
             <h4>Watch this episode in…</h4>
             <div className="segmented">
-              {Array.from(new Set([script.lang, ...STUDIO_LANGS, "de", "ko"])).map((code) => {
+              {Array.from(new Set([script.lang, ...STUDIO_LANGS])).map((code) => {
                 const l = LANGUAGES.find((x) => x.code === code) ?? getLanguage(code);
                 return <button key={code} className={prefs.target === code ? "on" : ""} onClick={() => { pause(); onPrefs({ target: code }); }}>{l.native}</button>;
               })}

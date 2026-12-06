@@ -64,7 +64,7 @@ export const LANGUAGES: Language[] = [
 ];
 
 /** Languages with hand-finished studio episodes (instant playback, no generation needed). */
-export const STUDIO_LANGS = ["es", "fr", "ja"];
+export const STUDIO_LANGS = ["es", "es-MX", "fr", "de", "it", "pt-BR", "ja", "ko", "zh"];
 
 export function getLanguage(code: string): Language {
   return (

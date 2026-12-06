@@ -1,5 +1,6 @@
 import type { CastMember, EpisodeScript } from "../types";
 import { L, lex } from "./helpers";
+import { MORE_STUDIO_EPISODES } from "./last-train-ep1-more";
 
 const castEs: CastMember[] = [
   { id: "hero", name: "Lucía", voice: "f", color: "#e0475b" },
@@ -608,7 +609,7 @@ export const lastTrainEp1Ja1: EpisodeScript = {
   ],
 };
 
-export const STUDIO_EPISODES: EpisodeScript[] = [lastTrainEp1Es1, lastTrainEp1Es3, lastTrainEp1Fr1, lastTrainEp1Ja1];
+export const STUDIO_EPISODES: EpisodeScript[] = [lastTrainEp1Es1, lastTrainEp1Es3, lastTrainEp1Fr1, lastTrainEp1Ja1, ...MORE_STUDIO_EPISODES];
 
 export function findStudioEpisode(seriesId: string, ep: number, lang: string, tier: number): EpisodeScript | undefined {
   const matches = STUDIO_EPISODES.filter((e) => e.seriesId === seriesId && e.ep === ep && e.lang === lang);
